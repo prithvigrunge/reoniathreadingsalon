@@ -28,8 +28,8 @@ A luxury, high-end website for Ronia Threading Salon in San Jose, California.
 
 ## Business Info
 
-- **Phone**: (408) 666-4106
-- **Email**: roniathreadingsalon@gmail.com
+- **Phone**: (408) 824-8585
+- **Email**: [roniathreadingsalon@gmail.com](https://roniasthreadingsalon.com/)
 - **Address**: 5645 Cottle Rd, San Jose, CA 95123-3625
 - **Hours**: Monday - Sunday, 11:00 AM - 7:00 PM
 
